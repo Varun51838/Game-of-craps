@@ -6,4 +6,4 @@ if a 2, 3, or 12 (craps) is rolled, it loses.
 Any other number becomes the "point".
 The shooter then continues to roll, aiming to roll the point number again before rolling a 7.
 If the point is rolled first, the bet wins;
-if a 7 is rolled first, it loses.  
+if a 7 is rolled first, you loose.  
